@@ -1,0 +1,12 @@
+node_modules
+next.config.js
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.DS_Store
+.vscode/
+/.next/
+.next/
+next-env.d.ts
+
